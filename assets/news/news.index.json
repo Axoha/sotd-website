@@ -1,5 +1,14 @@
 [
     {
+        "id": "2026-12-3",
+        "boxType": "Announcement",
+        "thumbnail": "2026-12-3.png",
+        "title": "It's December",
+        "body": "The second newsletter where I talk about winter and other uninteresting things.",
+        "publishTime": "2026-12-03 20:30",
+        "file": "2026-12-3.md"
+    },
+    {
         "id": "2026-11-18",
         "boxType": "Announcement",
         "thumbnail": "2026-11-18.png",
