@@ -1583,6 +1583,98 @@
                 ]
             }
         ]
+      },
+      "sweetie": {
+        "name": "Sweetie",
+        "title": "Houston's Beloved Pet",
+        "images": [
+            {
+                "title": "",
+                "file": "SweetieCard.png",
+                "credits": ""
+            }
+        ],
+        "blockOne": {
+            "Sources": "Houston's Diary. Shortened for the reader's convenience.",
+            "Origin": "New Babylon's Earth <a href=\"/error/index.html\">Sol-3¹</a>, <a href=\"/error/index.html\">Saint Kalina</a>",
+            "Species": "Cat",
+            "Gender": "Female",
+            "Birthday": "February 23rd, 2755"
+        },
+        "blockTwo": [
+            {
+                "heading": "General Information",
+                "paragraphs": [
+                    "<i>Sweetie</i> is a barely brushed black cat from the streets of <a href=\"/error/index.html\">Saint Kalina</a>. She found her way to <a href=\"/pages/cast/characters/index.html?id=houstonMarch\">Houston March</a> when they were homeless for a certain time, and accompanied them ever since. Its rumored that both of them were desperate for love at the time.",
+                    "<i>Sweetie</i> is willing to do anything, and I mean anything for a little treat. Is even capable of walking on two legs, but finds it uncomfortable and only does it when she's getting something from a fridge.",
+                    "She went on many flights across the universe with <a href=\"/pages/cast/characters/index.html?id=rose\">ROSE's</a> private expedition crew. Saddening that it ended the way it did."
+                ]
+            },
+            {
+                "heading": "Trivia From A Place Above",
+                "listItems": [
+                    "Inspired by various street cats."
+                ]
+            },
+            {
+                "heading": "Connections",
+                "listItems": [
+                    "<i><a href=\"/pages/cast/characters/index.html?id=houstonMarch\">Houston March</a> (Owner, Loved)</i>",
+                    "<i><a href=\"/pages/cast/characters/index.html?id=larsTerma\">Lars Mai Terma</a> (Loved)</i>",
+                    "<i><a href=\"/pages/cast/characters/index.html?id=billNebula\">Bill Nebula</a> (Hiss)</i>"
+                ]
+            }
+        ]
+      },
+      "zarichCooper": {
+        "name": "Zarich Vin Cooper",
+        "title": "Electro Lunatic",
+        "images": [
+            {
+                "title": "",
+                "file": "zarichCard.png",
+                "credits": ""
+            }
+        ],
+        "blockOne": {
+            "Sources": "Nucleu Town Experiment Logs. New Babylon Criminals Vol. III. CITADEL Tartarus Complete History. Shortened for the reader's convenience.",
+            "Origin": "<a href=\"/error/index.html\">Dashania-7</a>, Nucleu Town (Formerly Mossville)",
+            "Species": "Xin, Stage III",
+            "Gender": "Male",
+            "Birthday": "April 29th, 2032 (Dashania-7 Time)",
+            "Height / Weight": "217 cm (7' 1\") / 115 kg (253 lbs)",
+            "Blood Type": "Cu",
+            "Internet Username": "[ BANNED FROM UNIVERSAL INTERNET ]"
+        },
+        "blockTwo": [
+            {
+                "heading": "General Information",
+                "paragraphs": [
+                    "<i>Zarich Cooper</i> was once a young <a href=\"/error/index.html\">Xin</a> child who idolized <a href=\"/pages/cast/characters/index.html?id=electroman\">Electroman</a> throughout the darkest times on <a href=\"/error/index.html\">Dashania-7</a>. He was raised in an apocalyptic world without law, without rule, and without hope. Anarchy was all that he knew.",
+                    "During the year 2041 when <a href=\"/error/index.html\">Nucleu Town</a> was first founded, the core city of <i>Dashania-7</i>, a totalitarian regime was put in place almost immediately by the <a href=\"/pages/cast/characters/index.html?id=manoftomorrow\">'Man of Tomorrow,'</a> the face of <a href=\"/error/index.html\">Nucleus</a>. What once was a decimated icy world littered with nothing but ruins and rubble from the consequences of a nuclear war, was now a developed world of tomorrow. Upon creation of <i>Nucleu Town</i>, <i>Zarich</i> was separated from his family to live and work as a <i>Xin</i> battery. He had nothing but a puppet replica of <i>Electroman</i> and several comic issues not in a tidy order.",
+                    "With an idea he worked on since his teenage years, at the age of 18 he initiated his escape plan. Obviously, he failed despite an impressive effort; he was caught and sent for immediate execution via electrocution. Something must've gone terribly wrong in the system, or maybe it was all a part of his plan, but the electrocution failed and the machine ended up being a part of him.",
+                    "<i>Zarich Vin Cooper</i> since then lived the dream of his idol, <i>Electroman</i>, with his hatred for monarchy burning more fiercely than ever. Throughout the dozens of years he brought nothing but chaos and violence wherever he went. He and his various colleagues of similar kind were caught, multiple times, but he was always the one who broke free from any chain and cell strapped to him.",
+                    "Eventually, he forgot about his dream and reason for why he's doing this... Not that he cares."
+                ]
+            },
+            {
+                "heading": "Trivia From A Place Above",
+                "listItems": [
+                    "Used to have a katana, not anymore... Unless...",
+                    "I made this guy when I was a kid, too.",
+                    "Featured in some stop-motion films you'll have to try really hard to find."
+                ]
+            },
+            {
+                "heading": "Connections",
+                "listItems": [
+                    "<i><a href=\"/pages/cast/characters/index.html?id=geezaCooper\">Geeza Vin Cooper</a> (Sister)</i>",
+                    "<i><a href=\"/pages/cast/characters/index.html?id=eve\">EVE</a> (Most Despised)</i>"
+                ]
+            }
+        ]
       }
 }
+
+
 
