@@ -1,4 +1,4 @@
-import { applyGlobalTheme } from "/assets/javascript/theme/theme.js"
+import { revealPage, getCurrentTheme } from "/assets/javascript/theme/theme.js"
 import { timeAgo } from "/assets/javascript/timeAgo.js"
 import { parseTime } from "/assets/javascript/parseTime.js"
 import { loadUpdates } from "/assets/javascript/updates.js"
@@ -29,6 +29,7 @@ latest.forEach((article) => {
 
     notifier.className = `${article.boxType.toLowerCase()} notifier`
     notifier.dataset.box = article.boxType
+    notifier.src = `/assets/home/SpecialNotifier/${article.boxType}/${article.boxType}${getCurrentTheme()}.png`
 
     title.innerHTML = article.title
     title.className = "articleTitle"
@@ -54,4 +55,6 @@ latest.forEach((article) => {
 
 loadUpdates()
 
-applyGlobalTheme(localStorage.getItem("theme"))
+const pending = [...document.images].map(img => img.decode().catch(() => {}))
+await Promise.race([Promise.all(pending), new Promise(r => setTimeout(r, 1500))])
+revealPage()

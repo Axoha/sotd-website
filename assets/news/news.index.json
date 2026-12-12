@@ -1,5 +1,14 @@
 [
     {
+        "id": "2026-12-12",
+        "boxType": "LatestRelease",
+        "thumbnail": "2026-12-12.png",
+        "title": "THE STYLE UPDATE",
+        "body": "Improve your browsing experience with this one simple trick!",
+        "publishTime": "2026-12-12 03:10",
+        "file": "2026-12-12.md"
+    },
+    {
         "id": "2026-12-3",
         "boxType": "Announcement",
         "thumbnail": "2026-12-3.png",

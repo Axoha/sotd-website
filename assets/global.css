@@ -39,32 +39,46 @@ body {
     margin: 0;
 }
 
-.themeDropdown {
+/* ---- the two buttons: star on top, background selector below ---- */
+.themeDropdown,
+.bgDropdown {
+    --btn: 1.875rem;        /* button size */
+    --gap: 0.5rem;          /* space between the buttons and the navbar */
+    --stack-top: 9.66rem;   /* where the pair starts vertically */
+
     position: absolute;
-    display: flex;
-    align-items: end;
-    flex-direction: column;
-    top: 9.97rem;
-    left: -5.625rem;
-    min-width: 7.698rem;
+    /* right edge sits --gap to the left of the navbar's left edge (2rem in) */
+    right: calc(100% - 2rem + var(--gap));
+    width: var(--btn);
+    height: var(--btn);
 }
 
-.themeDropdown img {
-    display: flex;
-    height: 1.875rem;
+.themeDropdown { top: var(--stack-top); }
+.bgDropdown    { top: calc(var(--stack-top) + var(--btn)); }
+
+.themeDropdown img,
+.bgDropdown img {
+    display: block;
+    height: var(--btn);
 }
 
-.themeDropdown button {
+.themeDropdown .themeToggle,
+.bgDropdown .bgToggle {
     all: unset;
     cursor: pointer;
 }
 
-.themeMenu {
-    position: relative;
+/* ---- menus: open to the left of their button ---- */
+.themeMenu,
+.bgMenu {
+    width: max-content;
+    position: absolute;
+    top: 0;
+    right: 100%;
+    margin-right: 0.25rem;
 
     display: flex;
     flex-direction: column;
-    text-align: center;
     padding: 0.5rem;
 
     background: black;
@@ -72,7 +86,8 @@ body {
     z-index: 20;
 
     opacity: 0;
-    transform: translateY(-0.5rem) scale(0.95);
+    transform: translateX(0.5rem) scale(0.95);
+    transform-origin: right top;
     pointer-events: none;
 
     transition:
@@ -80,9 +95,32 @@ body {
         transform 120ms ease-out;
 }
 
-.themeMenu.open {
+.themeMenu { text-align: center; }
+
+.bgMenu {
+    max-height: 18rem;              /* about 6 options, then it scrolls */
+    overflow-y: auto;
+    overscroll-behavior: contain;   /* scrolling the menu never scrolls the page behind it */
+    scrollbar-width: thin;
+    scrollbar-color: var(--theme-accent) black;
+}
+
+.bgMenu::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+.bgMenu::-webkit-scrollbar-track {
+    background: black;
+}
+
+.bgMenu::-webkit-scrollbar-thumb {
+    background: var(--theme-accent);
+}
+
+.themeMenu.open,
+.bgMenu.open {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateX(0) scale(1);
     pointer-events: auto;
 }
 
@@ -94,6 +132,46 @@ body {
 
 .themeOption:hover {
     color: var(--theme-accent)
+}
+
+/* ---- background selector options (with square previews) ---- */
+.bgOption {
+    all: unset;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    white-space: nowrap;
+}
+
+.bgOption:hover {
+    color: var(--theme-accent);
+}
+
+.bgPreview {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    background-size: cover;
+    background-position: center;
+    border: 0.0625rem solid var(--theme-accent);
+}
+
+.bgDivider {
+    flex: none;
+    height: 0;
+    margin: 0.375rem 0;
+    border-top: 0.0625rem solid var(--theme-accent);
+}
+
+.bgPreviewDefault {
+    background: #222;
+    color: white;
+    font-size: 0.9rem;
 }
 
 .titleText {

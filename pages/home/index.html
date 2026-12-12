@@ -7,6 +7,11 @@
     <link rel="stylesheet" href="/assets/global.css">
     <link rel="stylesheet" href="./home.css">
     <title>Home - SOTD</title>
+    <style>html.theme-loading { visibility: hidden; }</style>
+    <script>
+    document.documentElement.classList.add("theme-loading");
+    setTimeout(() => document.documentElement.classList.remove("theme-loading"), 2000); // safety net
+    </script>
 </head>
 
 <body>
@@ -27,6 +32,22 @@
                 <button class="themeOption" data-theme="Red">Red</button>
             </div>
         </div>
+        <div class="bgDropdown">
+    <button class="bgToggle"><img src="/assets/socialmediaicons/ButtonBG.png"></button>
+    <div class="bgMenu">
+        <button class="bgOption" data-bg="default">
+            <span class="bgPreview bgPreviewDefault">?</span>Default
+        </button>
+        <button class="bgOption" data-bg="LoveCity">
+            <span class="bgPreview" style="background-image:url(/assets/home/ChosenBackgrounds/LoveCity.png)"></span>Love City
+        </button>
+        <!-- repeat for each background in BACKGROUNDS -->
+         <div class="bgDivider"></div>
+           <button class="bgOption" data-bg="Stars">
+           <span class="bgPreview" style="background-image:url(/assets/home/ChosenBackgrounds/Patterns/Stars.png)"></span>Stars
+</button>
+    </div>
+</div>
         <div class="hero">
             <div class="logo">
                 <img id="logo" src="/assets/home/Logo/LogoPink.png">
